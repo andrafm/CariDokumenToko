@@ -19,8 +19,8 @@ if exist "D:\SD\APLIKASI SURVEI LOKASI\build\nc\downloads" set "NUITKA_CACHE_DIR
  --enable-plugin=tk-inter --windows-console-mode=disable ^
  --windows-icon-from-ico=assets/ikon.ico --include-data-dir=assets=assets ^
  --company-name=AndraFM --product-name="Cari Dokumen Toko" --file-description="Cari Dokumen Toko" ^
- --file-version=1.1.0.0 --product-version=1.1.0.0 --copyright="(c) 2026 AndraFM" ^
- --onefile-tempdir-spec="{CACHE_DIR}/AndraFM/CariDokumenToko/program/1.1.0" ^
+ --file-version=1.1.1.0 --product-version=1.1.1.0 --copyright="(c) 2026 AndraFM" ^
+ --onefile-tempdir-spec="{CACHE_DIR}/AndraFM/CariDokumenToko/program/1.1.1" ^
  --nofollow-import-to=unittest,pydoc,doctest,pdb,lib2to3,distutils,setuptools,pip,test,tests,idlelib,turtle,turtledemo,sqlite3,asyncio,xmlrpc,tkinter.test,tkinter.tix,numpy,pandas,PIL.AvifImagePlugin,PIL._avif,PIL.WebPImagePlugin,PIL._webp,PIL.ImageQt,PIL.ImageTk ^
  --noinclude-data-files="tcl/tzdata/**" --noinclude-data-files="tcl/msgs/**" --noinclude-data-files="tk/msgs/**" ^
  --noinclude-data-files="tk/demos/**" --noinclude-data-files="tk/images/**" ^

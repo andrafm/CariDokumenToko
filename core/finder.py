@@ -41,6 +41,7 @@ AKAR_PBB = "10. PBB"
 PBB_BUKTI_RE = re.compile(r"tagihan|bukti|kwitansi|kuitansi|validasi", re.I)
 PBB_RENTANG_RE = re.compile(r"(?<!\d)(20\d\d)\s*[-–]\s*(20\d\d)(?!\d)")
 PBB_TAHUN_RE = re.compile(r"(?<!\d)(20\d\d)(?!\d)")
+PBB_RENTANG_NAMA_RE = re.compile(r"PBB 20\d\d-20\d\d")
 
 
 def tahun_pbb(files: list[str], tahun_bayar: str) -> str:
@@ -497,10 +498,21 @@ class Finder:
                                  jumlah_file=len(self.g.files_recursive(src)) if jenis == "dir" else (1 if jenis else 0))
                     if jenis is None:
                         k.catatan.append("sumber di CSV tidak ada di G")
+                    m = re.match(r"10\. PBB\\PBB (20\d\d)\\", src)
+                    if bagian == "PBB" and b.asal == "CSV" and m and jenis:
+                        files = self.g.files_recursive(src) if jenis == "dir" else [src]
+                        th = tahun_pbb(files, m.group(1))
+                        if "-" in th:
+                            k.tujuan = re.sub(r"PBB 20\d\d(-20\d\d)?", f"PBB {th}", b.tujuan, count=1)
+                            k.catatan.append(f"nama CSV {b.tujuan} diganti rentang tahun dari tagihan/bukti bayar")
                     kand[key] = k
                 else:
                     k.catatan = [c for c in k.catatan if not c.startswith("RAGU")]
-                    if b.tujuan and b.status.upper() == "OK":
+                    if (b.asal == "CSV" and k.bagian == "PBB" and PBB_RENTANG_NAMA_RE.search(k.tujuan)
+                            and b.tujuan.upper() != k.tujuan.upper()):
+                        # PBB tunggakan: rentang dari tagihan/bukti bayar menang atas nama CSV (ingatan tetap menang)
+                        k.catatan.append(f"nama CSV {b.tujuan} diganti rentang tahun dari tagihan/bukti bayar")
+                    elif b.tujuan and b.status.upper() == "OK":
                         k.tujuan = b.tujuan                   # nama final yang sudah OK di CSV lebih dipercaya
                     elif b.tujuan and b.tujuan.upper() != k.tujuan.upper():
                         k.catatan.append(f"CSV usul nama: {b.tujuan} (status {b.status}, belum pasti)")

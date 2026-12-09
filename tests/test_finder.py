@@ -186,6 +186,40 @@ class RenovasiCsvTest(unittest.TestCase):
         self.assertEqual(self.kand(self.pem("OK", "2026 RETERMIN")).tujuan, "2026 RETERMIN")
 
 
+class PbbRentangCsvTest(unittest.TestCase):
+    """3031059: CSV OK 'PEMBAYARAN PBB 2026', tapi tagihan 2018-2026 -> rentang menang; ingatan tetap menang."""
+    REL = r"10. PBB\PBB 2026\1. Januari\1. A Yani Ngawi"
+
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        for n in ("Tagihan PBB A Yani Ngawi (2018-2026).pdf", "All Bukti TF 2018-2026 A Yani Ngawi.pdf"):
+            p = os.path.join(self.dir, self.REL, n)
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            open(p, "w").close()
+        self.g = GIndex(self.dir).scan()
+        self.stores = [st("3031059", "A Yani Margomulyo", "PB A Yani Ngawi", kota="NGAWI KAB")]
+
+    def tearDown(self):
+        shutil.rmtree(self.dir, ignore_errors=True)
+
+    def tujuan(self, asal, nama="PEMBAYARAN PBB 2026", stores=None):
+        from core.pemetaan import BarisPemetaan
+        pem = {"3031059": [BarisPemetaan("3031059", "", "PBB", self.REL, [self.REL], "", "OK", "", True, nama, 1,
+                                         asal=asal)]}
+        h = Finder(self.g, self.stores if stores is None else stores, pem).cari("3031059")
+        return {k.rel: k.tujuan for k in h.kandidat}[self.REL]
+
+    def test_rentang_menang_atas_csv(self):
+        self.assertEqual(self.tujuan("CSV"), "PEMBAYARAN PBB 2018-2026")
+
+    def test_ingatan_tetap_menang(self):
+        self.assertEqual(self.tujuan("INGATAN", "PBB NGAWI PILIHAN USER"), "PBB NGAWI PILIHAN USER")
+
+    def test_kandidat_hanya_dari_csv(self):
+        lain = [st("3031059", "Toko Lain Sekali", "PB Lain Sekali", kota="NGAWI KAB")]
+        self.assertEqual(self.tujuan("CSV", stores=lain), "PEMBAYARAN PBB 2018-2026")
+
+
 class UsmanSadarTest(unittest.TestCase):
     """3031009: folder SHM berisi LEGALITAS\\ + SIMBIS RENEWAL\\; folder Retermin hanya Excel = template."""
     SHM = r"8. SHM\GRESIK\1. USMAN SADAR KARANGTURI"

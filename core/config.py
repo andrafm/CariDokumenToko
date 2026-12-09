@@ -13,7 +13,7 @@ import sys
 import tempfile
 
 APLIKASI = "Cari Dokumen Toko"
-VERSI = "1.1.0"
+VERSI = "1.1.1"
 PEMBUAT = "AndraFM"
 TAHUN = 2026
 
