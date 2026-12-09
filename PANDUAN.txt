@@ -1,0 +1,34 @@
+CARI DOKUMEN TOKO  v1.0.0  -  AndraFM (c) 2026
+=============================================
+
+Mencari dokumen toko Cabang Surabaya di Google Drive (G) dan meng-copy ke folder tujuan di D.
+G HANYA DIBACA: tidak ada file yang dipindah, diubah, atau dihapus di G.
+
+CARA PAKAI
+1. Buka CariDokumenToko.exe (tidak perlu install).
+2. Ketik kode atau nama toko. Ctrl / Shift + klik untuk pilih banyak toko.
+3. Klik "Cari dokumen" (F5). Centang "Baca PDF" supaya tahun & jenis dibaca dari isi PDF.
+4. Periksa tabel: kuning = ragu, merah = cek nama / template. Arahkan kursor ke sel untuk lihat isi penuh.
+   Klik 2x kolom FOLDER TUJUAN untuk ganti nama, klik 2x SUMBER DI G untuk membuka foldernya.
+5. Pilih "Skip" (aman, file yang sudah ada dilewati) atau "Replace kalau beda"
+   (file lama tidak dihapus, dipindah ke _CADANGAN FILE LAMA).
+6. Klik "Copy terpilih" (Ctrl+Enter).
+
+FOLDER DATA (dibuat otomatis)
+Lokasi: %LOCALAPPDATA%\AndraFM\CariDokumenToko  (tertanam di laptop yang memakai).
+Tidak ada data yang disimpan di samping exe: exe boleh dibawa ke mana saja, folder exe tetap bersih.
+Ingatan & pengaturan tersimpan per laptop. Mau dipindah ke laptop lain? Salin ingatan.csv / config.json
+ke folder yang sama di laptop itu.
+Tombol "Folder data" di bawah log membuka folder ini.
+- config.json : lokasi Excel, folder G, folder tujuan, CSV pemetaan.
+                "pemetaan_csv" boleh nama file saja (mis. "pemetaan.csv") bila CSV ditaruh di folder data.
+- ingatan.csv : INGATAN OTOMATIS. Setiap baris yang berhasil di-copy dicatat (toko, sumber di G, nama folder).
+                Pencarian berikutnya sumber yang sama langsung "YAKIN (INGAT)" dengan nama yang sama.
+                Toko baru cukup dicek & di-copy sekali. Boleh dibuka di Excel; hapus barisnya untuk melupakan.
+- cache\      : daftar folder G & hasil baca PDF (supaya cepat). Boleh dihapus, akan dibuat ulang.
+- log\        : catatan copy & laporan sinkron (CSV).
+- error.log   : hanya muncul kalau ada error.
+
+SYARAT
+- Windows 10/11, Google Drive for Desktop aktif (drive G), Excel List Data Toko di lokasi config.json.
+- Buka pertama kali sedikit lebih lama (exe membongkar isinya sekali), berikutnya cepat.

@@ -1,0 +1,17 @@
+# hasil build & exe (exe dibagikan lewat GitHub Release)
+build/
+Portable/
+*.exe
+
+# data pengguna: jangan pernah di-commit
+config.json
+cache/
+log/
+ingatan.csv
+pemetaan*.csv
+error.log
+uji_exe.txt
+
+# python
+__pycache__/
+*.pyc
