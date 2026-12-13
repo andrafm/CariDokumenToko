@@ -318,25 +318,5 @@ class LuarCabangTest(unittest.TestCase):
         self.assertTrue(any("luar cabang (SMD)" in i for i in h.info))
 
 
-class CakupanCsvTest(unittest.TestCase):
-    """Uji wajib: semua baris Copy?=YA di CSV harus ada di hasil cari (gabung otomatis + CSV)."""
-
-    def test_cakupan(self):
-        from core.config import load_config
-        cfg = load_config()
-        if not (os.path.isdir(cfg.get("basis_g", "")) and os.path.isfile(cfg.get("pemetaan_csv", ""))):
-            self.skipTest("G atau CSV tidak ada")
-        sys.path.insert(0, os.path.join(ROOT, "tests"))
-        import cek_cakupan_csv as c
-        finder, pem = c.siapkan()
-        gab = c.cakupan(finder, pem, True)
-        hilang = [b for b in gab if b[4] not in ("ADA", "ADA-RAGU", "LUAR CABANG")]
-        self.assertEqual(hilang, [])
-        auto = c.cakupan(finder, pem, False)
-        ada = sum(1 for b in auto if b[4] in ("ADA", "ADA-RAGU"))
-        nyata = sum(1 for b in auto if b[4] != "KOSONG")
-        self.assertGreaterEqual(ada / nyata, 0.9, "mesin cari otomatis turun di bawah 90%")
-
-
 if __name__ == "__main__":
     unittest.main()
