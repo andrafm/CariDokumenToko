@@ -1,4 +1,4 @@
-//! Ikon + info versi pada cdt.exe (Windows). Ikon sama dengan versi Python: assets/ikon.ico.
+//! Ikon + info versi pada CariDokumenToko.exe (Windows). Ikon sama dengan versi Python: assets/ikon.ico.
 fn main() {
     println!("cargo:rerun-if-changed=../../assets/ikon.ico");
     if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("windows") {
@@ -7,6 +7,7 @@ fn main() {
             .set("ProductName", "Cari Dokumen Toko")
             .set("FileDescription", "Cari Dokumen Toko")
             .set("CompanyName", "AndraFM")
+            .set("OriginalFilename", "CariDokumenToko.exe")
             .set("LegalCopyright", "© 2026 AndraFM");
         if let Err(e) = res.compile() {
             println!("cargo:warning=ikon tidak terpasang: {e}");

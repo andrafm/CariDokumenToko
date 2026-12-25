@@ -113,7 +113,7 @@ Versi Rust:
 
 ```bash
 cd rust/cdt
-cargo build --release                  # exe: rust/cdt/target/release/cdt.exe
+cargo build --release                  # exe: rust/cdt/target/release/CariDokumenToko.exe
 cargo test                             # tes
 ```
 

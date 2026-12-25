@@ -1,7 +1,11 @@
 [package]
 name = "cdt"
-version = "0.1.0"
+version = "2.0.0"
 edition = "2024"
+
+[[bin]]
+name = "CariDokumenToko"
+path = "src/main.rs"
 
 [dependencies]
 calamine = { version = "0.40.0", features = ["chrono"] }
