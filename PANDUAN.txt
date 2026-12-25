@@ -1,4 +1,4 @@
-CARI DOKUMEN TOKO  v1.0.0  -  AndraFM (c) 2026
+CARI DOKUMEN TOKO  v2.0.0 (Rust)  -  AndraFM (c) 2026
 =============================================
 
 Mencari dokumen toko Cabang Surabaya di Google Drive (G) dan meng-copy ke folder tujuan di D.
@@ -31,4 +31,5 @@ Tombol "Folder data" di bawah log membuka folder ini.
 
 SYARAT
 - Windows 10/11, Google Drive for Desktop aktif (drive G), Excel List Data Toko di lokasi config.json.
-- Buka pertama kali sedikit lebih lama (exe membongkar isinya sekali), berikutnya cepat.
+- Baca isi PDF (tahun & jenis): butuh Python + pdfplumber (pip install pdfplumber) untuk PDF yang belum
+  pernah dibaca. PDF yang sudah ada di cache tidak butuh Python. Tanpa Python, file itu ditandai CEK.

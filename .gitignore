@@ -1,6 +1,5 @@
 # hasil build & exe (exe dibagikan lewat GitHub Release)
-build/
-Portable/
+target/
 *.exe
 
 # data pengguna: jangan pernah di-commit
@@ -11,12 +10,3 @@ ingatan.csv
 pemetaan*.csv
 error.log
 uji_exe.txt
-
-# python
-__pycache__/
-*.pyc
-
-# rust: hasil build
-target/
-*.pyd
-rust/ingatan-rs/fixtures/nul.csv
