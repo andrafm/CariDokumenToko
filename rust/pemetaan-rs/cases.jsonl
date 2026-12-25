@@ -1,0 +1,321 @@
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "Hello World"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "😀ab"], "ok": ["trailing."], "post": true}
+{"fn": "normalisasi_sumber", "args": ["b", "a..b"], "ok": ["b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ünïcödé", "{name} has {count} items"], "ok": ["ünïcödé"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["s ", "{name} has {count} items"], "ok": ["s"], "post": true}
+{"fn": "normalisasi_sumber", "args": [":a.b.c", ".b.c"], "ok": [":a.b.c"], "post": true}
+{"fn": "normalisasi_sumber", "args": [".b", "a.b.c"], "ok": [".b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["tab\tseparated", "😀./x/**/*.json"], "ok": ["tab\tseparated"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["key_name-1", "ab"], "ok": ["key_name-1"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbul", "src/a/b.ts"], "ok": ["İstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["line1\nline2", "İstanbul"], "ok": ["line1\nline2"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ab", "a..b"], "ok": ["ab"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["  padded  src/a/b.ts", " padded  src/a/b."], "ok": ["padded  src/a/b.ts"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.jsonab", "ΣΊΣΥΦΟΣ"], "ok": ["./x/**/*.jsonab"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["key_name-1", "abline1\nline2"], "ok": ["key_name-1"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["Hello Worlda..b", "key_name-1"], "ok": ["Hello Worlda..b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "straßehello"], "ok": ["trailing."], "post": true}
+{"fn": "normalisasi_sumber", "args": ["HELLO", "HELLOkey_name-1"], "ok": ["HELLO"], "post": true}
+{"fn": "normalisasi_sumber", "args": [" padded ", "  padded  "], "ok": ["padded"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbul", "hello"], "ok": ["İstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": [".leading", "a😀b😀c"], "ok": [".leading"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["Σ", "ΣΊΣΥΦΟΣ"], "ok": ["Σ"], "post": true}
+{"fn": "normalisasi_sumber", "args": [":", "abc"], "ok": [":"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["Hello World", "line1\nline2"], "ok": ["Hello World"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["hello", "a.b.c"], "ok": ["hello"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["tab\tseparated", ""], "ok": ["tab\tseparated"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["dded  ", ".leading  padded  "], "ok": ["dded"], "post": true}
+{"fn": "normalisasi_sumber", "args": [":", ":"], "ok": [":"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bom", "﻿bom"], "ok": ["﻿bom"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbul", "ünïcödé"], "ok": ["İstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bom", "ΣΊΣΥΦΟΣ"], "ok": ["﻿bom"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["Hello World", "Hello WorldΣΊΣΥΦΟΣ"], "ok": ["Hello World"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["trailing.ns:key.path", "g."], "ok": ["trailing.ns:key.path"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbul", "Hello World"], "ok": ["İstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["HELLO", ".leading"], "ok": ["HELLO"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bom", "{name} has {count} itemsstraße"], "ok": ["﻿bom"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mix", "ΣΊΣΥΦΟΣemoji 👍🏽 mix"], "ok": ["emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mix", "x"], "ok": ["emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀", "  padded  "], "ok": ["😀"], "post": true}
+{"fn": "normalisasi_sumber", "args": [".b", "a..b"], "ok": [".b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["本語", "日本語のテキスト"], "ok": ["本語"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mix", "{name} has {count} items"], "ok": ["emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a.b.c", "HELLO😀"], "ok": ["a.b.c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["", "straßea..b"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["é", "﻿bom"], "ok": ["é"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ΣΊΣΥΦΟΣ", "é"], "ok": ["ΣΊΣΥΦΟΣ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["日本語のテキスト", "語のテ"], "ok": ["日本語のテキスト"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["", "hello world"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["", "emoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a.b.c", "İstanbul"], "ok": ["a.b.c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.json", "a"], "ok": ["./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a/b.", "src/a/b.ts"], "ok": ["a/b."], "post": true}
+{"fn": "normalisasi_sumber", "args": ["straße", "./x/**/*.json"], "ok": ["straße"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["straßekey_name-1", "trailing."], "ok": ["straßekey_name-1"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ling", "a.b.ctrailing."], "ok": ["ling"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbul", "İstanbul"], "ok": ["İstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ling", "trailing."], "ok": ["ling"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "tab\tseparated"], "ok": ["trailing."], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ns:key.path", "{name} has {count} items日本語のテキスト"], "ok": ["ns:key.path"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["line1\nline2hello world", "abc"], "ok": ["line1\nline2hello world"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["hello world", "abc😀"], "ok": ["hello world"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["tab\tseparated", "a:b:c"], "ok": ["tab\tseparated"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mix", "key_name-1"], "ok": ["emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀.leading", "é"], "ok": ["😀.leading"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mix", "hello world"], "ok": ["emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ünïcödé", "hello"], "ok": ["ünïcödé"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["in", "ns:key.pathtrailing."], "ok": ["in"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["tab\tseparated", "é"], "ok": ["tab\tseparated"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a", "ünïcödé"], "ok": ["a"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["", "étab\tseparated"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["́", "é"], "ok": ["́"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a..b", "straße"], "ok": ["a..b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["KEY_NAME-1:", "key_name-1:"], "ok": ["KEY_NAME-1:"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mixtrailing.", "ns:key.path"], "ok": ["emoji 👍🏽 mixtrailing."], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a:b:c", "helloΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a", "日本語のテキスト  padded  "], "ok": ["a"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["é", "src/a/b.ts"], "ok": ["é"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a.b.c", "a😀b😀c"], "ok": ["a.b.c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a..b", "B"], "ok": ["a..b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ke", "ns:key.path"], "ok": ["ke"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀", "😀"], "ok": ["😀"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["hello world", "{name} has {count} items"], "ok": ["hello world"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bom", "emoji 👍🏽 mix"], "ok": ["﻿bom"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["src/a/b.ts", "a..b"], "ok": ["src/a/b.ts"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["hello", "hello world"], "ok": ["hello"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emo", "ns:key.pathemoji 👍🏽 mix"], "ok": ["emo"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a😀b😀c", "日本語のテキストhello world"], "ok": ["a😀b😀c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a.b.c", "key_name-1"], "ok": ["a.b.c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ns:key.path", "src/a/b.ts"], "ok": ["ns:key.path"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["{name} has {count} items", "a😀b😀c"], "ok": ["{name} has {count} items"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.jsonHello World", "a:b:c"], "ok": ["./x/**/*.jsonHello World"], "post": true}
+{"fn": "normalisasi_sumber", "args": [".leading", ".leadi"], "ok": [".leading"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["abc", "日本語のテキストkey_name-1"], "ok": ["abc"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["", "😀"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["HELLO", ""], "ok": ["HELLO"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀", "﻿bomsrc/a/b.ts"], "ok": ["😀"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ab", "a😀b😀c"], "ok": ["ab"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["line1\nline2emoji 👍🏽 mix", "  padded  "], "ok": ["line1\nline2emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["日本語のテキスト", "ns:key.path"], "ok": ["日本語のテキスト"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mix", "Hello World"], "ok": ["emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["  padded  ", "DDED"], "ok": ["padded"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["hello world", "a:b:c"], "ok": ["hello world"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["tab\tseparated", "key_name-1"], "ok": ["tab\tseparated"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ns:key.path", "s"], "ok": ["ns:key.path"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mixline1\nline2", "a😀b😀c"], "ok": ["emoji 👍🏽 mixline1\nline2"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a😀b😀cemoji 👍🏽 mix", "é"], "ok": ["a😀b😀cemoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["hello", "hello"], "ok": ["hello"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["A😀B😀", "a😀b😀c"], "ok": ["A😀B😀"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["abc", ".leading:"], "ok": ["abc"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a", "a"], "ok": ["a"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["key_name-1", "Hello World"], "ok": ["key_name-1"], "post": true}
+{"fn": "normalisasi_sumber", "args": [".leading", "emoji 👍🏽 mix"], "ok": [".leading"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ng", "trailing."], "ok": ["ng"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["Hello World", "o "], "ok": ["Hello World"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bomtab\tseparated", "ns:key.path"], "ok": ["﻿bomtab\tseparated"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["é", "́"], "ok": ["é"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ΣΊΣΥΦΟΣ", ":"], "ok": ["ΣΊΣΥΦΟΣ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mix", "trailing."], "ok": ["emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "ILING"], "ok": ["trailing."], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.json", "trailing."], "ok": ["./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["Hello World", "orl"], "ok": ["Hello World"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["{name} has {count} itemsHELLO", "line1\nline2"], "ok": ["{name} has {count} itemsHELLO"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["hello world", "key_name-1"], "ok": ["hello world"], "post": true}
+{"fn": "normalisasi_sumber", "args": [":", "a.b.c"], "ok": [":"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["HELLOa😀b😀c", "日本語のテキストns:key.path"], "ok": ["HELLOa😀b😀c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["日本語のテキスト", "ab"], "ok": ["日本語のテキスト"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ΣΊΣΥΦΟΣ", "ΟΣ"], "ok": ["ΣΊΣΥΦΟΣ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["é", "HELLO"], "ok": ["é"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ab", "ünïcödé"], "ok": ["ab"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["SR", "src/a/b.ts"], "ok": ["SR"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["é  padded  ", "a😀b😀ca.b.c"], "ok": ["é  padded"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["u", "İstanbul"], "ok": ["u"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀HELLO", "emoji 👍🏽 mix"], "ok": ["😀HELLO"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["key_name-1", ":"], "ok": ["key_name-1"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.json", "./x/**/*.j"], "ok": ["./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": [":", "a:b:c"], "ok": [":"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a.b.c", "straße"], "ok": ["a.b.c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ab", "ab"], "ok": ["ab"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["hello", "tab\tseparated"], "ok": ["hello"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbul", ":"], "ok": ["İstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["line1\nline2", "E"], "ok": ["line1\nline2"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["n", "line1\nline2"], "ok": ["n"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["line1\nline2:", "é"], "ok": ["line1\nline2:"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["日本語のテキスト", "a:b:cns:key.path"], "ok": ["日本語のテキスト"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bom", "straße"], "ok": ["﻿bom"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["abc", "abc"], "ok": ["abc"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["line1\nline2", "\nl"], "ok": ["line1\nline2"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["Hello World", "  padded  "], "ok": ["Hello World"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a.b.c", "HELLO"], "ok": ["a.b.c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["dded  ", "  padded  "], "ok": ["dded"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mix", "🏽 "], "ok": ["emoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a", "straßeHello World"], "ok": ["a"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "abc"], "ok": ["trailing."], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a", "emoji 👍🏽 mixa😀b😀c"], "ok": ["a"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a..bİstanbul", "HELLO"], "ok": ["a..bİstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["  padded  ./x/**/*.json", ":"], "ok": ["padded  ./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["日本語のテキス", "日本語のテキスト"], "ok": ["日本語のテキス"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["x", "emoji 👍🏽 mix"], "ok": ["x"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["1", "key_name-1"], "ok": ["1"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["{name} has {count} items", "😀日本語のテキスト"], "ok": ["{name} has {count} items"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ab", "emoji 👍🏽 mix﻿bom"], "ok": ["ab"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ΣΊΣΥΦΟΣ", "a.b.c"], "ok": ["ΣΊΣΥΦΟΣ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ΣΊΣΥΦΟΣ", "{name} has {count} items.leading"], "ok": ["ΣΊΣΥΦΟΣ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbul", "{name} has {count} items"], "ok": ["İstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["  padded  a", "日本語のテキスト"], "ok": ["padded  a"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbulemoji 👍🏽 mix", "ns:key.path"], "ok": ["İstanbulemoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bom", "src/a/b.ts"], "ok": ["﻿bom"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["src/a/b.ts", "."], "ok": ["src/a/b.ts"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.json", "ΣΊΣΥΦΟΣ"], "ok": ["./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["  padded  ", "HELLO"], "ok": ["padded"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a😀b😀c", "key_name-1"], "ok": ["a😀b😀c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["b", "İstanbul"], "ok": ["b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀ns:key.path", "ns:key.path"], "ok": ["😀ns:key.path"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["line1\nline2hello world", "Hello World"], "ok": ["line1\nline2hello world"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a", "a.b.c"], "ok": ["a"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ab", ""], "ok": ["ab"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.json", "ab"], "ok": ["./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["aa:b:c", "emoji 👍🏽 mix"], "ok": ["aa:b:c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["", "tab\tseparated"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿boma:b:c", "src/a/b.ts"], "ok": ["﻿boma:b:c"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ΣΊΣΥΦΟΣ", "tab\tseparated"], "ok": ["ΣΊΣΥΦΟΣ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["  padded  ", "ns:key.path"], "ok": ["padded"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["line1\nline2", "src/a/b.ts"], "ok": ["line1\nline2"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a:b:c", "./x/**/*.jsona.b.c"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a", ":"], "ok": ["a"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.json", "ns:key.path"], "ok": ["./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["emoji 👍🏽 mixemoji 👍🏽 mix", "line1\nline2"], "ok": ["emoji 👍🏽 mixemoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a:b:c", ":"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["abc", "ns:key.path"], "ok": ["abc"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["abc", "a😀b😀c"], "ok": ["abc"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a.b.cΣΊΣΥΦΟΣ", "﻿bom"], "ok": ["a.b.cΣΊΣΥΦΟΣ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["日本語のテキストünïcödé", "emoji 👍🏽 mix"], "ok": ["日本語のテキストünïcödé"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ünïcödé", "ΣΊΣΥΦΟΣ"], "ok": ["ünïcödé"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bom", "😀{name} has {count} items"], "ok": ["﻿bom"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["", "./x/**/*.json"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["./x/**/*.json", "a😀b😀c"], "ok": ["./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["abemoji 👍🏽 mix", "./x/**/*.jsonhello world"], "ok": ["abemoji 👍🏽 mix"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["İstanbul", "a.b.c"], "ok": ["İstanbul"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["abc", "ab"], "ok": ["abc"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a😀b😀c😀", "line1\nline2"], "ok": ["a😀b😀c😀"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["héllo wörld", "Hello World"], "ok": ["héllo wörld"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["👍🏽 thumbs", "Hello World"], "ok": ["👍🏽 thumbs"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["日本語", "Hello World"], "ok": ["日本語"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["", "Hello World"], "ok": [], "post": true}
+{"fn": "normalisasi_sumber", "args": ["é", "Hello World"], "ok": ["é"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["straße", "Hello World"], "ok": ["straße"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ılık ırmak", "Hello World"], "ok": ["ılık ırmak"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["👨‍👩‍👧 family", "Hello World"], "ok": ["👨‍👩‍👧 family"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a b", "Hello World"], "ok": ["a b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["ΣΊΣΥΦΟΣ", "Hello World"], "ok": ["ΣΊΣΥΦΟΣ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a😀b", "Hello World"], "ok": ["a😀b"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["﻿bom", "Hello World"], "ok": ["﻿bom"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a²b x½ y①", "Hello World"], "ok": ["a²b x½ y①"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["aⅠb Ⅻ", "Hello World"], "ok": ["aⅠb Ⅻ"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["a𐐀b 𝐀bc", "Hello World"], "ok": ["a𐐀b 𝐀bc"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["कि ٣٤", "Hello World"], "ok": ["कि ٣٤"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "héllo wörld"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "👍🏽 thumbs"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "日本語"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", ""], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "é"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "İstanbul"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "straße"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "ılık ırmak"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "👨‍👩‍👧 family"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "a b"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "ΣΊΣΥΦΟΣ"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "a😀b"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "﻿bom"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "a²b x½ y①"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "aⅠb Ⅻ"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "a𐐀b 𝐀bc"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "कि ٣٤"], "ok": ["😀./x/**/*.json"], "post": true}
+{"fn": "normalisasi_sumber", "args": ["G:\\Shared drives\\Store Development SBY\\3031002. RAYA KALI RUNGKUT\\1. LEGALITAS", "G:\\Shared drives\\Store Development SBY"], "ok": ["3031002. RAYA KALI RUNGKUT\\1. LEGALITAS"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":1}}
+{"fn": "normalisasi_sumber", "args": ["G:\\Shared drives\\Store Development SBY\\3031002. RAYA KALI RUNGKUT\\1. LEGALITAS", "G:\\Shared drives\\Store Development SBY\\"], "ok": ["3031002. RAYA KALI RUNGKUT\\1. LEGALITAS"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":2}}
+{"fn": "normalisasi_sumber", "args": ["G:\\Shared drives\\Store Development SBY\\3031002. RAYA KALI RUNGKUT\\1. LEGALITAS", "G:\\"], "ok": ["Shared drives\\Store Development SBY\\3031002. RAYA KALI RUNGKUT\\1. LEGALITAS"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":3}}
+{"fn": "normalisasi_sumber", "args": ["G:\\Shared drives\\Store Development SBY\\3031002. RAYA KALI RUNGKUT\\1. LEGALITAS", ""], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":4}}
+{"fn": "normalisasi_sumber", "args": ["G:\\Shared drives\\Store Development SBY\\3031002. RAYA KALI RUNGKUT\\1. LEGALITAS", "İİ"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":5}}
+{"fn": "normalisasi_sumber", "args": ["G:\\...\\Store Development SBY\\3031004. A\\3. PSM\\PSM 2020.pdf | PSM 2022.pdf | 3. PSM\\PSM 2024.pdf", "G:\\Shared drives\\Store Development SBY"], "ok": ["3031004. A\\3. PSM\\PSM 2020.pdf", "3. PSM\\PSM 2022.pdf", "3. PSM\\PSM 2024.pdf"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":6}}
+{"fn": "normalisasi_sumber", "args": ["G:\\...\\Store Development SBY\\3031004. A\\3. PSM\\PSM 2020.pdf | PSM 2022.pdf | 3. PSM\\PSM 2024.pdf", "G:\\Shared drives\\Store Development SBY\\"], "ok": ["3031004. A\\3. PSM\\PSM 2020.pdf", "3. PSM\\PSM 2022.pdf", "3. PSM\\PSM 2024.pdf"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":7}}
+{"fn": "normalisasi_sumber", "args": ["G:\\...\\Store Development SBY\\3031004. A\\3. PSM\\PSM 2020.pdf | PSM 2022.pdf | 3. PSM\\PSM 2024.pdf", "G:\\"], "ok": ["3031004. A\\3. PSM\\PSM 2020.pdf", "3. PSM\\PSM 2022.pdf", "3. PSM\\PSM 2024.pdf"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":8}}
+{"fn": "normalisasi_sumber", "args": ["G:\\...\\Store Development SBY\\3031004. A\\3. PSM\\PSM 2020.pdf | PSM 2022.pdf | 3. PSM\\PSM 2024.pdf", ""], "ok": ["3031004. A\\3. PSM\\PSM 2020.pdf", "3. PSM\\PSM 2022.pdf", "3. PSM\\PSM 2024.pdf"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":9}}
+{"fn": "normalisasi_sumber", "args": ["G:\\...\\Store Development SBY\\3031004. A\\3. PSM\\PSM 2020.pdf | PSM 2022.pdf | 3. PSM\\PSM 2024.pdf", "İİ"], "ok": ["3031004. A\\3. PSM\\PSM 2020.pdf", "3. PSM\\PSM 2022.pdf", "3. PSM\\PSM 2024.pdf"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":10}}
+{"fn": "normalisasi_sumber", "args": ["g:\\shared drives\\store development sby\\X\\legalitas10. PBB\\PBB 2025\\", "G:\\Shared drives\\Store Development SBY"], "ok": ["10. PBB\\PBB 2025"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":11}}
+{"fn": "normalisasi_sumber", "args": ["g:\\shared drives\\store development sby\\X\\legalitas10. PBB\\PBB 2025\\", "G:\\Shared drives\\Store Development SBY\\"], "ok": ["10. PBB\\PBB 2025"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":12}}
+{"fn": "normalisasi_sumber", "args": ["g:\\shared drives\\store development sby\\X\\legalitas10. PBB\\PBB 2025\\", "G:\\"], "ok": ["10. PBB\\PBB 2025"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":13}}
+{"fn": "normalisasi_sumber", "args": ["g:\\shared drives\\store development sby\\X\\legalitas10. PBB\\PBB 2025\\", ""], "ok": ["10. PBB\\PBB 2025"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":14}}
+{"fn": "normalisasi_sumber", "args": ["g:\\shared drives\\store development sby\\X\\legalitas10. PBB\\PBB 2025\\", "İİ"], "ok": ["10. PBB\\PBB 2025"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":15}}
+{"fn": "normalisasi_sumber", "args": ["(tidak ada) | - | D:\\SD\\lain.pdf", "G:\\Shared drives\\Store Development SBY"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":16}}
+{"fn": "normalisasi_sumber", "args": ["(tidak ada) | - | D:\\SD\\lain.pdf", "G:\\Shared drives\\Store Development SBY\\"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":17}}
+{"fn": "normalisasi_sumber", "args": ["(tidak ada) | - | D:\\SD\\lain.pdf", "G:\\"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":18}}
+{"fn": "normalisasi_sumber", "args": ["(tidak ada) | - | D:\\SD\\lain.pdf", ""], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":19}}
+{"fn": "normalisasi_sumber", "args": ["(tidak ada) | - | D:\\SD\\lain.pdf", "İİ"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":20}}
+{"fn": "normalisasi_sumber", "args": ["  G:\\Shared drives\\Store Development SBY\\İstanbul\\a.pdf  ", "G:\\Shared drives\\Store Development SBY"], "ok": ["İstanbul\\a.pdf"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":21}}
+{"fn": "normalisasi_sumber", "args": ["  G:\\Shared drives\\Store Development SBY\\İstanbul\\a.pdf  ", "G:\\Shared drives\\Store Development SBY\\"], "ok": ["İstanbul\\a.pdf"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":22}}
+{"fn": "normalisasi_sumber", "args": ["  G:\\Shared drives\\Store Development SBY\\İstanbul\\a.pdf  ", "G:\\"], "ok": ["Shared drives\\Store Development SBY\\İstanbul\\a.pdf"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":23}}
+{"fn": "normalisasi_sumber", "args": ["  G:\\Shared drives\\Store Development SBY\\İstanbul\\a.pdf  ", ""], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":24}}
+{"fn": "normalisasi_sumber", "args": ["  G:\\Shared drives\\Store Development SBY\\İstanbul\\a.pdf  ", "İİ"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":25}}
+{"fn": "normalisasi_sumber", "args": ["x | y | ", "G:\\Shared drives\\Store Development SBY"], "ok": ["x", "3. PSM\\y"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":26}}
+{"fn": "normalisasi_sumber", "args": ["x | y | ", "G:\\Shared drives\\Store Development SBY\\"], "ok": ["x", "3. PSM\\y"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":27}}
+{"fn": "normalisasi_sumber", "args": ["x | y | ", "G:\\"], "ok": ["x", "3. PSM\\y"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":28}}
+{"fn": "normalisasi_sumber", "args": ["x | y | ", ""], "ok": ["x", "3. PSM\\y"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":29}}
+{"fn": "normalisasi_sumber", "args": ["x | y | ", "İİ"], "ok": ["x", "3. PSM\\y"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":30}}
+{"fn": "normalisasi_sumber", "args": ["", "G:\\Shared drives\\Store Development SBY"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":31}}
+{"fn": "normalisasi_sumber", "args": ["", "G:\\Shared drives\\Store Development SBY\\"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":32}}
+{"fn": "normalisasi_sumber", "args": ["", "G:\\"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":33}}
+{"fn": "normalisasi_sumber", "args": ["", ""], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":34}}
+{"fn": "normalisasi_sumber", "args": ["", "İİ"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":35}}
+{"fn": "normalisasi_sumber", "args": [" | ", "G:\\Shared drives\\Store Development SBY"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":36}}
+{"fn": "normalisasi_sumber", "args": [" | ", "G:\\Shared drives\\Store Development SBY\\"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":37}}
+{"fn": "normalisasi_sumber", "args": [" | ", "G:\\"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":38}}
+{"fn": "normalisasi_sumber", "args": [" | ", ""], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":39}}
+{"fn": "normalisasi_sumber", "args": [" | ", "İİ"], "ok": [], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":40}}
+{"fn": "normalisasi_sumber", "args": ["C:", "G:\\Shared drives\\Store Development SBY"], "ok": ["C:"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":41}}
+{"fn": "normalisasi_sumber", "args": ["C:", "G:\\Shared drives\\Store Development SBY\\"], "ok": ["C:"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":42}}
+{"fn": "normalisasi_sumber", "args": ["C:", "G:\\"], "ok": ["C:"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":43}}
+{"fn": "normalisasi_sumber", "args": ["C:", ""], "ok": ["C:"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":44}}
+{"fn": "normalisasi_sumber", "args": ["C:", "İİ"], "ok": ["C:"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":45}}
+{"fn": "normalisasi_sumber", "args": ["ab:cd", "G:\\Shared drives\\Store Development SBY"], "ok": ["ab:cd"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":46}}
+{"fn": "normalisasi_sumber", "args": ["ab:cd", "G:\\Shared drives\\Store Development SBY\\"], "ok": ["ab:cd"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":47}}
+{"fn": "normalisasi_sumber", "args": ["ab:cd", "G:\\"], "ok": ["ab:cd"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":48}}
+{"fn": "normalisasi_sumber", "args": ["ab:cd", ""], "ok": ["ab:cd"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":49}}
+{"fn": "normalisasi_sumber", "args": ["ab:cd", "İİ"], "ok": ["ab:cd"], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":50}}
+{"fn": "normalisasi_sumber", "args": ["\\\\\\", "G:\\Shared drives\\Store Development SBY"], "ok": [""], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":51}}
+{"fn": "normalisasi_sumber", "args": ["\\\\\\", "G:\\Shared drives\\Store Development SBY\\"], "ok": [""], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":52}}
+{"fn": "normalisasi_sumber", "args": ["\\\\\\", "G:\\"], "ok": [""], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":53}}
+{"fn": "normalisasi_sumber", "args": ["\\\\\\", ""], "ok": [""], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":54}}
+{"fn": "normalisasi_sumber", "args": ["\\\\\\", "İİ"], "ok": [""], "post": true,"from":{"source":"inputs","file":"C:\\Users\\Administrator\\AppData\\Local\\Temp\\claude\\s\\311037870217\\scratchpad\\pemetaan_inputs.jsonl","line":55}}
+{"fn": "normalisasi_sumber", "args": ["aa", "Hello World"], "ok": ["aa"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["aaa", "Hello World"], "ok": ["aaa"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["a", "Hello World"], "ok": ["a"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "He"], "ok": ["😀./x/**/*.json"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "Hel"], "ok": ["😀./x/**/*.json"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "H"], "ok": ["😀./x/**/*.json"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["éé", "Hello World"], "ok": ["éé"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "éé"], "ok": ["😀./x/**/*.json"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["é", "Hello World"], "ok": ["é"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["😀./x/**/*.json", "é"], "ok": ["😀./x/**/*.json"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["tr", "😀ab"], "ok": ["tr"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["tra", "😀ab"], "ok": ["tra"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["t", "😀ab"], "ok": ["t"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "aa"], "ok": ["trailing."], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "aaa"], "ok": ["trailing."], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "a"], "ok": ["trailing."], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["", "😀ab"], "ok": [], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["trailing.", ""], "ok": ["trailing."], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["éé", "😀ab"], "ok": ["éé"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "éé"], "ok": ["trailing."], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["é", "😀ab"], "ok": ["é"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["trailing.", "é"], "ok": ["trailing."], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["bb", "a..b"], "ok": ["bb"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["bbb", "a..b"], "ok": ["bbb"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["b", "a."], "ok": ["b"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["b", "a.."], "ok": ["b"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["b", "a"], "ok": ["b"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["", "a..b"], "ok": [], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["b", ""], "ok": ["b"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["éé", "a..b"], "ok": ["éé"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["b", "éé"], "ok": ["b"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["é", "a..b"], "ok": ["é"], "post": true,"from":{"source":"boundary"}}
+{"fn": "normalisasi_sumber", "args": ["b", "é"], "ok": ["b"], "post": true,"from":{"source":"boundary"}}

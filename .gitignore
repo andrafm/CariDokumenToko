@@ -15,3 +15,8 @@ uji_exe.txt
 # python
 __pycache__/
 *.pyc
+
+# rust: hasil build
+target/
+*.pyd
+rust/ingatan-rs/fixtures/nul.csv

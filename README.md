@@ -8,6 +8,7 @@
 
 [![Download](https://img.shields.io/github/v/release/andrafm/CariDokumenToko?label=Download%20exe&style=for-the-badge&color=c9a24a&labelColor=1e1b18)](https://github.com/andrafm/CariDokumenToko/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-c9a24a?style=for-the-badge&labelColor=1e1b18&logo=windows&logoColor=c9a24a)
+![Rust](https://img.shields.io/badge/Rust-v2.0.0-c9a24a?style=for-the-badge&labelColor=1e1b18&logo=rust&logoColor=c9a24a)
 ![Python](https://img.shields.io/badge/Python-3.10-c9a24a?style=for-the-badge&labelColor=1e1b18&logo=python&logoColor=c9a24a)
 
 <img src="docs/utama.png" alt="Tampilan utama Cari Dokumen Toko" width="100%">
@@ -29,6 +30,28 @@ Mencarinya satu per satu bisa makan setengah jam per toko. **Cari Dokumen Toko**
 | 🧾 **PBB multi-tahun** | Tunggakan yang dibayar sekaligus otomatis jadi `PEMBAYARAN PBB 2018-2026`, dari file tagihan & bukti bayar. |
 | 🛡️ **Aman** | Drive G **hanya dibaca**. Tidak ada yang dipindah, diubah, atau dihapus. File lama di tujuan dicadangkan, tidak ditimpa begitu saja. |
 | ⚡ **Ringan** | Satu file exe, tanpa instal. Indeks Drive disimpan, jadi buka berikutnya instan. |
+
+## 🦀 Versi Rust (v2.0.0): lebih cepat
+
+Mulai v2.0.0 aplikasi ditulis ulang dengan **Rust** (UI egui, satu file exe). Cara kerja, tampilan, dan hasilnya sama dengan versi Python, hanya lebih cepat.
+
+| Diukur di data asli (366 toko, 2.754 folder G) | Python | Rust |
+|---|---|---|
+| Cari dokumen **semua 366 toko** (muat Excel + daftar G dari cache + cari) | 2,7 detik | **1,0 detik** (± 2,7× lebih cepat) |
+
+**Sama persis dengan versi Python**, dicek satu per satu:
+
+- Baca Excel: 366 toko, semua kolom sama.
+- Scan G: 2.754 folder, urutan sama.
+- Hasil cari: 0 beda dari 366 toko.
+- Laporan sinkron: CSV sama byte-per-byte.
+- Copy (skip / replace + cadangan): isi dan tanggal file sama.
+
+Catatan:
+
+- **Baca isi PDF** (tahun & jenis) tetap memakai `pdfplumber` lewat Python, karena pembaca PDF Rust memberi hasil berbeda di 71 dari 1.232 PDF. Untuk PDF yang sudah pernah dibaca (ada di cache) Python tidak diperlukan. Kalau Python tidak ada, file itu ditandai **CEK**, tidak ditebak.
+- Format data di `%LOCALAPPDATA%\AndraFM\CariDokumenToko` sama, jadi versi Python dan Rust bisa saling pakai data.
+- Kode Rust ada di [`rust/cdt`](rust/cdt). Catatan keputusan di [`rust/DECISIONS.md`](rust/DECISIONS.md).
 
 ## 📸 Tampilan
 
@@ -84,6 +107,14 @@ pip install -r requirements.txt
 python app.py                          # jalankan
 python -m unittest discover -s tests   # tes
 tools\build_exe.bat                    # build exe (Nuitka, satu file)
+```
+
+Versi Rust:
+
+```bash
+cd rust/cdt
+cargo build --release                  # exe: rust/cdt/target/release/cdt.exe
+cargo test                             # tes
 ```
 
 <div align="center">

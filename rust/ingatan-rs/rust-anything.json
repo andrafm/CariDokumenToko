@@ -1,0 +1,57 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "core/ingatan.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "ingatan-rs",
+  "exports": [
+    {
+      "name": "baca",
+      "file": "core/ingatan.py",
+      "line": 36,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        }
+      ],
+      "returns": "Record<string, dict[]>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "catat",
+      "file": "core/ingatan.py",
+      "line": 20,
+      "reason": "menulis file; rekaman dengan path acak bisa membuat file di mana saja. Ditulis ulang di app Rust dengan test byte-per-byte"
+    },
+    {
+      "name": "ke_pemetaan",
+      "file": "core/ingatan.py",
+      "line": 53,
+      "reason": "membuat objek BarisPemetaan (dataclass)"
+    },
+    {
+      "name": "gabung",
+      "file": "core/ingatan.py",
+      "line": 67,
+      "reason": "menerima/membuat objek BarisPemetaan (dataclass)"
+    },
+    {
+      "name": "muat_pengetahuan",
+      "file": "core/ingatan.py",
+      "line": 84,
+      "reason": "mengembalikan objek BarisPemetaan (dataclass)"
+    }
+  ],
+  "end_state": "scaffold"
+}

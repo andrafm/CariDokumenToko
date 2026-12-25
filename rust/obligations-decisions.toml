@@ -1,0 +1,6 @@
+[[size]]
+adr = "ADR-007"
+date = "2026-12-24"
+reason = '''Meniru modul csv (C) dan dekoder utf-8-sig Python persis; crate csv Rust beda di NUL, batas field, dan baris \r. Diizinkan user 2026-12-25: 'Izinkan batas 4x''''
+unit = "core/ingatan.py"
+max = 4.0
